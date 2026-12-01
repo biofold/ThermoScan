@@ -8,3 +8,5 @@ Contact: emidio.capriotti@unibo.it
 of a PMC web page displayed by Google Chrome to the ThermoScan WebServer. 
 
  - **[ThermoScan WebServer](https://folding.biofold.org/thermoscan)**: automatic scan a maximum of 1,000 articles for each job.
+
+Last update: 2026-12-01
